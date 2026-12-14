@@ -1,14 +1,12 @@
 # Hebrew Homograph Set 2023
 
-> ## v2 (corrected, ACL 2026)
-> A human–AI–audited, **corrected** version of this challenge set is now available in
-> [`HebrewHomographChallengeSet_v2/`](HebrewHomographChallengeSet_v2/): diacritization errors fixed,
-> new vocalization forms added, and a human–verified **gold standard** of 7,241 sentences
-> (15 files, 12 homograph groups) with 271 confirmed errors and per–error difficulty annotations.
-> If you use the corrected set, please also cite:
-> *Hillel Gershuni and Avi Shmidman, "Human-AI Annotation Error Auditing for Hebrew Diacritization with Frontier LLMs", Proceedings of ACL 2026.*
-> See [`HebrewHomographChallengeSet_v2/README.md`](HebrewHomographChallengeSet_v2/README.md) for details.
-> (v2 delimits the target word with guillemets `«…»` instead of the v1 double-dagger.)
+> **[Hebrew Homograph Challenge Set v2.1](HebrewHomographChallengeSet_v2.1/) is the recommended version.**
+>
+> In v2, some experimental files used the same sentence numbers for different sentences after shuffling. Matching by number caused some corrections and omissions to affect the wrong examples. In v2.1 we matched the original review decisions to the sentence and the exact word marked in it. For example, we restored the noun אִמְרָה in 82 examples that v2 labeled as the verb אָמְרָה.
+>
+> [What changed and how to score v2.1](HebrewHomographChallengeSet_v2.1/README.md) · [Previous version (v2)](HebrewHomographChallengeSet_v2/)
+>
+> If you use v2.1, please also cite Hillel Gershuni and Avi Shmidman, “Human-AI Annotation Error Auditing for Hebrew Diacritization with Frontier LLMs”, Proceedings of ACL 2026.
 
 The challenge set enclosed here accompanies our paper from EACL 2023. Please cite this paper when using the challenge set:
 
